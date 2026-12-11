@@ -562,7 +562,7 @@
 - [ForeactLabs/OpenExecutive](https://github.com/ForeactLabs/OpenExecutive) - AI-powered virtual executive team — a single coherent executive persona backed by 8 specialist agents (FastAPI + Next.js).
 - [MatrAIx-ai/MatrAIx-Persona-8B](https://github.com/MatrAIx-ai/MatrAIx-Persona-8B) - Simulate Before Reality.
 - [wangqinsi1/Vision-Zero](https://github.com/wangqinsi1/Vision-Zero) - [COLM 2026] From RLVR to RLSVR: Task Transformation Induces Self-Verifiable Rewards for Open-Ended LLM Self-Improvement.
-- [lvy010/AI-wiki](https://github.com/lvy010/AI-wiki) - AI Full Stack: Data, Algorithms, Models, Hardware, Architecture
+- [lvy010/AI-wiki](https://github.com/lvy010/AI-wiki) - AI RSI x Data, Algorithms, Models, Hardware, Architecture
 - [anthropics/jacobian-lens](https://github.com/anthropics/jacobian-lens) - Companion code for the global workspace interpretability paper
 - [sapientinc/HRM-Text](https://github.com/sapientinc/HRM-Text) - HRM-Text is a 1B text generation model based on the HRM architecture, strengthened by task completion and latent space reasoning.
 - [nv-tlabs/Gamma-World](https://github.com/nv-tlabs/Gamma-World) - Implementation of Gamma-World: Generative Multi-Agent World Modeling Beyond Two Players
