@@ -196,6 +196,7 @@
 
 ## HTML 
 
+- [HymnOfLight/tensor-oracle-manga](https://github.com/HymnOfLight/tensor-oracle-manga) - 破译天降神谕 · 算术张量几何互动漫画课堂 | Tensor Oracle Manga
 - [subfish-zhou/conditional-goldbach-lean](https://github.com/subfish-zhou/conditional-goldbach-lean) - Lean 4 formalization of conditional Goldbach results under GRH and spectral assumptions, with independent TeX and comparator audits.
 - [Gen-Verse/RSI-Anything](https://github.com/Gen-Verse/RSI-Anything) - RSI-Anything: Unlocking Recursive Self-Improvement with World Models
 - [Self-Developing-Agents/Self-Developing-Agents.github.io](https://github.com/Self-Developing-Agents/Self-Developing-Agents.github.io) - Self-Developing Agents — research blog
@@ -911,6 +912,7 @@
 
 ## TeX 
 
+- [goldengrape/arithmetic-tensor-geometry-zh](https://github.com/goldengrape/arithmetic-tensor-geometry-zh) - 算术张量几何入门：距离、整除与共享一个比特的代价
 - [sahibzada-allahyar/math](https://github.com/sahibzada-allahyar/math) - 
 - [Argonaut-Math/argonaut-math-quasi-riemann-boundary](https://github.com/Argonaut-Math/argonaut-math-quasi-riemann-boundary) - English paper and Lean 4 proof sources for a refinement of the quasi-Riemann zero-free boundary from 7/8 to 3499999/4000000.
 - [yhwu-is/Linear-Algebra-Left-Undone](https://github.com/yhwu-is/Linear-Algebra-Left-Undone) - 线性代数：未竟之美
