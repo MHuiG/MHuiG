@@ -45,7 +45,7 @@ Wish you a good-looking profile README!
 ---
 
 <!--START_SECTION:progressBar-->
-⏳ Year progress { █████████████████████████████▁ } 98.06 %
+⏳ Year progress { █████████████████████████████▁ } 98.13 %
 
 <!--END_SECTION:progressBar-->
 
